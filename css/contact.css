@@ -1,0 +1,189 @@
+/* =========================
+   CONTACT MODAL
+========================= */
+
+.contact-modal {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+
+  width: min(500px, 92vw);
+  max-height: 90dvh;
+
+  padding: 0;
+  border: none;
+
+  background-color: var(--ivory);
+  color: var(--black);
+
+  overflow-y: auto;
+}
+
+.contact-modal::backdrop {
+  background-color: rgba(23, 23, 23, 0.65);
+  backdrop-filter: blur(5px);
+}
+
+body.contact-open {
+  overflow: hidden;
+}
+
+.contact-container {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+
+  padding: clamp(25px, 4vw, 45px);
+}
+
+/* Close Button */
+
+.contact-close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+
+  display: grid;
+  place-items: center;
+
+  width: 35px;
+  height: 35px;
+
+  background: transparent;
+  color: var(--black);
+  border: none;
+
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.contact-close:hover {
+  transform: rotate(90deg);
+}
+
+/* Heading */
+
+.contact-container h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  letter-spacing: -0.05em;
+}
+
+.contact-description {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  opacity: 0.75;
+}
+
+/* Contact Methods */
+
+.contact-methods {
+  display: flex;
+  flex-direction: column;
+
+  border-top: 1px solid var(--beige);
+  border-bottom: 1px solid var(--beige);
+}
+
+.contact-method {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  padding: 22px 0;
+
+  transition: opacity 0.3s ease;
+}
+
+.contact-method:hover {
+  opacity: 0.6;
+}
+
+.contact-method-info {
+  flex: 1;
+
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contact-method-info h3 {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.contact-method-info span {
+  font-size: 0.85rem;
+  opacity: 0.65;
+}
+
+.contact-method svg {
+  width: 22px;
+  height: 22px;
+}
+
+/* Contact Button */
+
+.contact-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 18px 20px;
+
+  background-color: var(--black);
+  color: var(--ivory);
+  border: 1px solid var(--black);
+
+  font-size: 0.9rem;
+
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+.contact-btn:hover {
+  background-color: var(--ivory);
+  color: var(--black);
+}
+
+.contact-note {
+  text-align: center;
+  font-size: 0.75rem;
+  opacity: 0.6;
+}
+
+/* Entrance Animation */
+
+.contact-modal[open] {
+  animation: contact-enter 0.35s ease both;
+}
+
+@keyframes contact-enter {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .contact-modal[open] {
+    animation: none;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+  .contact-container {
+    padding: 30px 25px;
+    gap: 18px;
+  }
+}

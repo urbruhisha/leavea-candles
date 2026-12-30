@@ -1,0 +1,504 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="LeaVea Candles — handcrafted soy candles, thoughtfully poured in small batches."
+    />
+
+    <title>The Collection | LeaVea Candles</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/colors.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/collection.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/modal.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+  </head>
+
+  <body id="top">
+    <!-- =========================
+         NAVIGATION
+    ========================== -->
+
+    <header class="header">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="logo">leavea.</a>
+
+        <ul class="nav-links" id="nav-links">
+          <li>
+            <a href="collection.html" aria-current="page"> Collection </a>
+          </li>
+
+          <li>
+            <a href="#contact" data-contact-open>Contact</a>
+          </li>
+
+          <li>
+            <a href="index.html#how-to-order">How to Order</a>
+          </li>
+        </ul>
+
+        <div class="nav-actions">
+          <!-- Shopping Bag -->
+          <button
+            type="button"
+            class="bag-toggle"
+            aria-label="Open shopping bag"
+            aria-haspopup="dialog"
+          >
+            <i data-lucide="shopping-bag"></i>
+            <span class="bag-count">0</span>
+          </button>
+
+          <!-- Mobile Menu -->
+          <button
+            type="button"
+            class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="nav-links"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="collection-page">
+      <!-- =========================
+             COLLECTION HERO
+        ========================== -->
+
+      <section class="collection-hero">
+        <div class="collection-heading">
+          <span class="eyebrow"> Hand-poured / Small batch </span>
+
+          <h1>The Collection.</h1>
+
+          <p>Discover handcrafted candles made for your everyday moments.</p>
+        </div>
+      </section>
+
+      <!-- =========================
+             COLLECTION PRODUCTS
+        ========================== -->
+
+      <section class="collection-section">
+        <!-- Filters and Sorting -->
+        <div class="collection-toolbar">
+          <div
+            class="collection-filters"
+            role="group"
+            aria-label="Filter candles"
+          >
+            <button
+              type="button"
+              class="filter-btn active"
+              data-filter="all"
+              aria-pressed="true"
+            >
+              All Candles
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="scented"
+              aria-pressed="false"
+            >
+              Scented
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="decorative"
+              aria-pressed="false"
+            >
+              Decorative
+            </button>
+
+            <button
+              type="button"
+              class="filter-btn"
+              data-filter="custom"
+              aria-pressed="false"
+            >
+              Custom
+            </button>
+          </div>
+
+          <!-- Sorting -->
+          <div class="collection-sort">
+            <label for="sort-products">Sort by:</label>
+
+            <select id="sort-products">
+              <option value="default">Featured</option>
+
+              <option value="price-low">Price: Low to High</option>
+
+              <option value="price-high">Price: High to Low</option>
+
+              <option value="name-az">Name: A–Z</option>
+
+              <option value="name-za">Name: Z–A</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Product Count -->
+        <div class="collection-meta">
+          <p id="product-count" aria-live="polite"></p>
+        </div>
+
+        <!-- Dynamic Product Grid -->
+        <div class="product-grid" id="collection-products">
+          <!-- Products generated through JavaScript -->
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-top">
+          <!-- Brand -->
+          <div class="footer-brand">
+            <a href="index.html" class="footer-logo"> leavea. </a>
+
+            <p>Hand-poured / Small batch</p>
+          </div>
+
+          <!-- Navigation -->
+          <div class="footer-links">
+            <span class="footer-label">Explore</span>
+
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collection</a>
+            <a href="index.html#how-to-order">How to Order</a>
+          </div>
+
+          <!-- Social and Contact -->
+          <div class="footer-links">
+            <span class="footer-label">Get in touch</span>
+
+            <a
+              href="https://www.instagram.com/leavea_candles/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Instagram <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </a>
+
+            <a href="#contact" data-contact-open>Contact <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- Large Wordmark -->
+        <div class="footer-wordmark" aria-hidden="true">LeaVea Candles</div>
+
+        <!-- Bottom Footer -->
+        <div class="footer-bottom">
+          <p>© 2026 LeaVea Candles. All rights reserved.</p>
+
+          <a href="#top" class="back-to-top">
+            Back to top
+            <i data-lucide="arrow-up"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- =========================
+     PRODUCT DETAILS MODAL
+========================== -->
+
+    <dialog class="product-modal" id="product-modal">
+      <div class="modal-container">
+        <!-- Close Button -->
+        <button
+          type="button"
+          class="modal-close"
+          aria-label="Close product details"
+        >
+          <i data-lucide="x"></i>
+        </button>
+
+        <!-- Product Photography -->
+        <div class="modal-gallery">
+          <div class="modal-image" id="modal-image">
+            <!-- Dynamic product image -->
+          </div>
+
+          <div class="modal-thumbnails">
+            <div class="modal-thumbnail"></div>
+            <div class="modal-thumbnail"></div>
+            <div class="modal-thumbnail"></div>
+          </div>
+        </div>
+
+        <!-- Product Information -->
+        <div class="modal-details">
+          <span class="modal-category" id="modal-category">
+            Scented Candle
+          </span>
+
+          <h2 id="modal-name">Black Currant + Jasmine</h2>
+
+          <p class="modal-price" id="modal-price">$24.00</p>
+
+          <div class="modal-divider"></div>
+
+          <p class="modal-description" id="modal-description">
+            A little warmth and comfort for your everyday moments.
+          </p>
+
+          <!-- Quantity -->
+          <div class="modal-quantity">
+            <span class="quantity-label">Quantity</span>
+
+            <div class="quantity-control">
+              <button
+                type="button"
+                id="quantity-minus"
+                aria-label="Decrease quantity"
+              >
+                −
+              </button>
+
+              <span id="modal-quantity" aria-live="polite">1</span>
+
+              <button
+                type="button"
+                id="quantity-plus"
+                aria-label="Increase quantity"
+              >
+                +
+              </button>
+            </div>
+          </div>
+
+          <!-- Add to Bag -->
+          <button type="button" class="modal-add-btn" id="modal-add-btn">
+            <span id="modal-add-text"> Add to Bag — $24.00 </span>
+
+            <i data-lucide="shopping-bag"></i>
+          </button>
+
+          <span class="modal-note"> Hand-poured / Small batch </span>
+        </div>
+      </div>
+    </dialog>
+    <!-- =========================
+     SHOPPING BAG DRAWER
+========================== -->
+
+    <dialog class="cart-drawer" id="cart-drawer" aria-labelledby="cart-title">
+      <div class="cart-container">
+        <!-- Header -->
+        <div class="cart-header">
+          <h2 id="cart-title">
+            Your Bag (<span id="cart-total-count">0</span>)
+          </h2>
+
+          <button
+            type="button"
+            class="cart-close"
+            aria-label="Close shopping bag"
+          >
+            <i data-lucide="x"></i>
+          </button>
+        </div>
+
+        <!-- Cart Products -->
+        <div class="cart-items" id="cart-items">
+          <!-- Empty Bag -->
+          <div class="cart-empty">
+            <i data-lucide="shopping-bag"></i>
+
+            <h3>Your bag is empty.</h3>
+
+            <p>Find a little something to brighten your day.</p>
+
+            <button type="button" class="btn-primary cart-continue">
+              Explore Collection <i data-lucide="arrow-up-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Cart Summary -->
+        <div class="cart-summary">
+          <div class="cart-subtotal">
+            <span>Subtotal</span>
+            <span id="cart-subtotal">$0.00</span>
+          </div>
+
+          <p class="cart-note">
+            Delivery and payment details will be confirmed through Instagram.
+          </p>
+
+          <button
+            type="button"
+            class="cart-order-btn"
+            id="cart-order-btn"
+            disabled
+          >
+            <span>Continue to Order</span>
+            <i data-lucide="arrow-up-right"></i>
+          </button>
+
+          <button type="button" class="cart-continue cart-continue-link">
+            Continue shopping
+          </button>
+        </div>
+        <!-- =========================
+     ORDER SUMMARY
+========================== -->
+
+        <div class="order-summary" id="order-summary" hidden>
+          <button type="button" class="order-back" id="order-back">
+            <i data-lucide="arrow-left"></i>
+            Back to bag
+          </button>
+
+          <div class="order-heading">
+            <span class="eyebrow">One last step</span>
+            <h2>Let's order.</h2>
+
+            <p>
+              Copy your order details and send them to us through Instagram.
+            </p>
+          </div>
+
+          <div class="order-message-container">
+            <label for="order-message">Your order details</label>
+
+            <textarea id="order-message" readonly rows="10"></textarea>
+          </div>
+
+          <button type="button" class="order-copy" id="order-copy">
+            <span id="order-copy-text">Copy Order Details</span>
+            <i data-lucide="copy"></i>
+          </button>
+
+          <a
+            href="https://www.instagram.com/leavea_candles/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="order-instagram"
+          >
+            Message Us on Instagram
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+
+          <p class="order-note">
+            Open our Instagram profile, tap Message, and paste your copied order
+            details. We'll confirm availability, payment, and delivery with you
+            directly.
+          </p>
+        </div>
+      </div>
+    </dialog>
+    <!-- =========================
+     CONTACT MODAL
+========================== -->
+
+    <dialog
+      class="contact-modal"
+      id="contact-modal"
+      aria-labelledby="contact-title"
+    >
+      <div class="contact-container">
+        <button
+          type="button"
+          class="contact-close"
+          aria-label="Close contact popup"
+        >
+          <i data-lucide="x"></i>
+        </button>
+
+        <span class="eyebrow">LeaVea / Contact</span>
+
+        <h2 id="contact-title">Let's talk.</h2>
+
+        <p class="contact-description">
+          Have a question, a custom candle idea, or something special in mind?
+          We'd love to hear from you.
+        </p>
+
+        <div class="contact-methods">
+          <a
+            href="https://www.instagram.com/leavea_candles/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contact-method"
+          >
+            <i data-lucide="message-circle"></i>
+
+            <div class="contact-method-info">
+              <h3>Instagram</h3>
+              <span>@leavea_candles</span>
+            </div>
+
+            <i data-lucide="arrow-up-right"></i>
+          </a>
+        </div>
+
+        <a
+          href="https://www.instagram.com/leavea_candles/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="contact-btn"
+        >
+          Send us a message
+          <i data-lucide="arrow-up-right"></i>
+        </a>
+
+        <p class="contact-note">Hand-poured with love. Always.</p>
+      </div>
+    </dialog>
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script src="js/main.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/contact.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+      lucide.createIcons();
+    </script>
+    <!-- GSAP -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+
+    <!-- ScrollTrigger -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+    <!-- Custom Animations -->
+    <script src="js/animations.js"></script>
+  </body>
+</html>

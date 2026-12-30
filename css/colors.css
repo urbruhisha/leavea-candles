@@ -1,0 +1,18 @@
+:root {
+  /* Warm Neutral Palette */
+  --ivory: #f8f6f0;
+  --sand: #e9e2d8;
+  --beige: #d4c8b9;
+  --taupe: #a69889;
+  --black: #171717;
+
+  /* Theme Colors */
+  --color-bg: var(--ivory);
+  --color-text: var(--black);
+  --color-primary: var(--sand);
+  --color-secondary: var(--beige);
+  --color-accent: var(--taupe);
+  --color-border: var(--black);
+  --color-button: var(--black);
+  --color-button-text: var(--ivory);
+}
